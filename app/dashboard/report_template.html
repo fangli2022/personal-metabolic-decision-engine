@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PMDE Evaluation Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+    h1, h2, h3 { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 14px; background: #fafafa; }
+    table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+    th, td { border: 1px solid #ddd; padding: 8px; font-size: 14px; text-align: left; }
+    th { background: #f2f2f2; }
+    pre { background: #f8f8f8; border: 1px solid #eee; padding: 12px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>Personal Metabolic Decision Engine — Evaluation Report</h1>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Peak Glucose</h3>
+      <div>{{peak_glucose}}</div>
+    </div>
+    <div class="card">
+      <h3>Peak Time</h3>
+      <div>{{peak_time_min}} min</div>
+    </div>
+    <div class="card">
+      <h3>Model Confidence</h3>
+      <div>{{model_confidence}}</div>
+    </div>
+    <div class="card">
+      <h3>Dip Risk</h3>
+      <div>{{dip_risk}}</div>
+    </div>
+  </div>
+
+  <h2>Recommendation</h2>
+  <pre>{{recommendation_json}}</pre>
+
+  <h2>Diagnostics</h2>
+  <pre>{{diagnostics_json}}</pre>
+
+  <h2>Calibration Report</h2>
+  <pre>{{calibration_json}}</pre>
+
+  <h2>Replay Segments</h2>
+  <pre>{{segments_json}}</pre>
+</body>
+</html>
